@@ -45,6 +45,10 @@ int getVals(intImg[], int height, int width) {
 	for (int i = 0; i < height; i++) {
 		for (int j = 0; j < width; j++) {	
 			scanf("%hhu", &intImg[i * width + j]);
+
+			if (j < width - 1) {
+				scanf(" ,");
+			}
 		}
 	}
 }
@@ -52,7 +56,7 @@ int getVals(intImg[], int height, int width) {
 void printImg(float floatImg[], int height, int width) {
 	for (int i = 0; i < height; i++) {
 		for (int j = 0; j < width; j++) {
-			printf("%f ", floatImg[i * width + j]);
+			printf("%.2f ", floatImg[i * width + j]);
 		}
 		printf("\n");
 	}
