@@ -10,9 +10,9 @@ The main function, `imgCvtGrayInttoFloat()`, converts each grayscale pixel from 
 
 Each pixel is normalized by dividing its original value by 255:
 
-\[
+$$
 \text{floatPixel} = \frac{\text{intPixel}}{255.0}
-\]
+$$
 
 This produces floating-point values within the range of 0.0 to 1.0.
 
