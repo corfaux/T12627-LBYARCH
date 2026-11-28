@@ -64,9 +64,9 @@ void benchmark(int height, int width) {
 
     printf("\nImage: %dx%d (%d pixels)\n", height, width, totalPixels);
     printf("Iterations: %d\n", ITERATIONS);
-    printf("Average: %.9f seconds\n", averageTime);
-    printf("Minimum: %.9f seconds\n", minTime);
-    printf("Maximum: %.9f seconds\n", maxTime);
+    printf("Average: %.9f milliseconds\n", averageTime * 1000);
+    printf("Minimum: %.9f milliseconds\n", minTime * 1000);
+    printf("Maximum: %.9f milliseconds\n", maxTime * 1000);
 
     free(intImg);
     free(floatImg);
