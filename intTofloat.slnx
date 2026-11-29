@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="intTofloat/intTofloat.vcxproj" />
+  <Project Path="intTofloat/intTofloat.vcxproj" Id="4a58a971-f758-4837-8bf8-5a0cbafc06ad" />
 </Solution>
