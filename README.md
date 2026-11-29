@@ -74,19 +74,17 @@ Only the execution time of the assembly conversion function was measured. Memory
 
 **System Specifications**
 
-- Processor: [Processor model]
-- RAM: [Amount of RAM]
-- Operating System: [Windows version]
-- Compiler: [MSVC version]
-- Assembler: NASM [version]
+- Processor: AMD Ryzen 7 7730U with Radeon Graphics (2.00 GHz)
+- RAM: 16 GB
+- Operating System: Windows 11
+- Compiler: MSVC 19.52.37029 (x64)
+- Assembler: NASM 2.16.01 
 
-| Image Dimensions | Number of Pixels | Execution Time |
+| Image Dimensions | Number of Pixels | Average Execution Time (ms)|
 |---|---:|---:|
-| 10 × 10 | 100 | [Time] |
-| 100 × 100 | 10,000 | [Time] |
-| 1000 × 1000 | 1,000,000 | [Time] |
-
-*Execution times are reported in [nanoseconds/microseconds/milliseconds].*
+| 10 × 10 | 100 | 0.000563333 |
+| 100 × 100 | 10,000 | 0.053926667  |
+| 1000 × 1000 | 1,000,000 | 4.330243333 |
 
 ### Performance Analysis
 
