@@ -8,8 +8,7 @@ from pathlib import Path
 # Once done, run test_runner.py in the root directory of the project to execute the tests.
 
 # EXE = Path("x64/Debug/lbyarchtest.exe")
-# ash testing
-EXE = Path("C:/Users/pa_as/Documents/GitHub/T12627-LBYARCH/x64/Debug/intTofloat.exe")
+
 TEST_DIR = Path("tests")
 EXPECTED_DIR = TEST_DIR / "expected"
 
