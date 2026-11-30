@@ -2,6 +2,9 @@
 
 Machine Project 2 for the DLSU LBYARCH course.
 
+- C FILES: Angel Arwen Reyes
+- ASM FUNCTION: Ashley Paulianna Reyes
+
 ## Overview
 
 This project implements grayscale image conversion from an integer-based representation to a floating-point representation using **C and x86-64 Assembly**.
