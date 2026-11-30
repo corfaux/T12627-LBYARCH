@@ -33,6 +33,7 @@ The program implements the following functionality:
 
 The image is represented as a one-dimensional array, with the total number of pixels calculated as `height × width`.
 
+<<<<<<< HEAD
 ## Repository Structure
 
 | File / Folder | Purpose |
@@ -44,6 +45,8 @@ The image is represented as a one-dimensional array, with the total number of pi
 | `./test_runner.py` | Automated testing for tests TC01-TC08 |
 | `docs/` | Documentation, benchmark results, and screenshots |
 
+=======
+>>>>>>> origin/main
 ### Implementation
 
 **C**
@@ -57,12 +60,18 @@ The image is represented as a one-dimensional array, with the total number of pi
 - Processes each pixel individually.
 - Uses scalar SIMD floating-point instructions to convert integer pixel values into normalized floating-point values.
 
+<<<<<<< HEAD
+=======
+## Quick Start
+
+>>>>>>> origin/main
 ### Prerequisites
 
 - Windows operating system
 - NASM assembler
 - Visual Studio C/C++ compiler (MSVC)
 
+<<<<<<< HEAD
 ## Video Demo 
 
 View the [program demo](https://youtu.be/1WOv32lX6CY)
@@ -73,6 +82,13 @@ Using Visual Studio
 1. Download the zipped file of this repository.
 2. Open `intTofloat.slnx` in Visual Studio
 3. Build the solution then input into the program your own test cases or the tests in `\tests`
+=======
+### Compilation and Execution
+
+todo
+
+Enter the image dimensions and grayscale pixel values when prompted.
+>>>>>>> origin/main
 
 ## Performance Evaluation
 
@@ -86,7 +102,11 @@ Only the execution time of the assembly conversion function was measured. Memory
 
 ### Execution Time Results
 
+<<<<<<< HEAD
 **System 1 Specifications**
+=======
+**System Specifications**
+>>>>>>> origin/main
 
 - Processor: AMD Ryzen 7 7730U with Radeon Graphics (2.00 GHz)
 - RAM: 16 GB
@@ -100,6 +120,7 @@ Only the execution time of the assembly conversion function was measured. Memory
 | 100 × 100 | 10,000 | 0.053926667  |
 | 1000 × 1000 | 1,000,000 | 4.330243333 |
 
+<<<<<<< HEAD
 **System 2 Specifications**
 
 - Processor: Intel CORE i7
@@ -137,6 +158,13 @@ The following includes additional timing details for the benchmark tests (Minimu
 **Conclusion:** The x86-64 assembly implementation can easily process over 200 frames per second at 1000×1000 pixels...
 
 ## Program Output & Correctness Check
+=======
+### Performance Analysis
+
+todo
+
+## Correctness Check
+>>>>>>> origin/main
 
 The correctness of the conversion was verified by checking whether the assembly function produces the expected normalized floating-point values.
 
@@ -146,12 +174,27 @@ For each input pixel, the expected output is calculated using:
 
 The resulting values are checked against the expected values to ensure that the conversion is accurate.
 
+<<<<<<< HEAD
+=======
+### Program Output
+
+>>>>>>> origin/main
 The following screenshot shows the program execution and the resulting converted image.
 
 ![Program output and correctness check](docs/program-output.png)
 
+<<<<<<< HEAD
 The program was tested automatically using `test_runner.py` across 8 small images with varying dimensions and values. 
 
 ![Python test](docs/python-test.png)
 
 
+=======
+## Repository Structure
+
+| File / Folder | Purpose |
+|---|---|
+| `cInterface.c` | C implementation for input, output, and program execution |
+| `imgCvtGrayInttoFloat.asm` | x86-64 Assembly implementation of the image conversion function |
+| `docs/` | Documentation, benchmark results, and screenshots |
+>>>>>>> origin/main
