@@ -156,23 +156,19 @@ The program was tested automatically using `test_runner.py` across 8 small image
 
 ## Contributors
 
-## Contributors
-
-<table align="center">
+<table>
   <tr>
-    <td align="center">
+    <td>
       <a href="https://github.com/corfaux">
-        <img src="https://github.com/corfaux.png" width="100px;" alt="Ashley Paulianna S. Reyes"/>
-        <br />
-        <sub><b>Ashley Paulianna S. Reyes</b></sub>
+        <img src="https://github.com/corfaux.png" width="60" height="60" style="border-radius: 50%;" alt="Ashley Paulianna S. Reyes"/>
       </a>
     </td>
-    <td align="center">
+    <td><a href="https://github.com/corfaux"><b>Ashley Paulianna S. Reyes</b></a></td>
+    <td>
       <a href="https://github.com/angele34">
-        <img src="https://github.com/angele34.png" width="100px;" alt="Angel Arwen E. Reyes"/>
-        <br />
-        <sub><b>Angel Arwen E. Reyes</b></sub>
+        <img src="https://github.com/angele34.png" width="60" height="60" style="border-radius: 50%;" alt="Angel Arwen E. Reyes"/>
       </a>
     </td>
+    <td><a href="https://github.com/angele34"><b>Angel Arwen E. Reyes</b></a></td>
   </tr>
 </table>
