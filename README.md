@@ -57,12 +57,6 @@ The image is represented as a one-dimensional array, with the total number of pi
 - Processes each pixel individually.
 - Uses scalar SIMD floating-point instructions to convert integer pixel values into normalized floating-point values.
 
-### Prerequisites
-
-- Windows operating system
-- NASM assembler
-- Visual Studio C/C++ compiler (MSVC)
-
 ## Video Demo 
 
 View the [program demo](https://youtu.be/1WOv32lX6CY)
@@ -109,7 +103,7 @@ Only the execution time of the assembly conversion function was measured. Memory
 - Assembler: NASM 2.16.01 
 
 The following includes additional timing details for the benchmark tests (Minimum and Maximum time across 30 iterations)
-![Benchmark Output](docs/benchmark-output.png)
+<img src="docs/benchmark-output.png" height="300" alt="Benchmark Output">
 
 ### Performance Analysis
 
@@ -148,11 +142,11 @@ The resulting values are checked against the expected values to ensure that the 
 
 The following screenshot shows the program execution and the resulting converted image.
 
-![Program output and correctness check](docs/program-output.png)
+<img src="docs/program-output.png" height="300" alt="Program Output">
 
 The program was tested automatically using `test_runner.py` across 8 small images with varying dimensions and values. 
 
-![Python test](docs/python-test.png)
+<img src="docs/python-test.png" height="300" alt="Python test results">
 
 ## Contributors
 
