@@ -134,7 +134,7 @@ The following includes additional timing details for the benchmark tests (Minimu
      - `1000×1000` is ~**92× slower** than `100×100` (vs. expected 100×) at about **108% scaling efficiency**
 4. **Execution Stability (Min vs. Max):** Across 30 iterations on System 2, minimum and average times remain tightly clustered (e.g., `4.71 ms` min vs. `4.92 ms` avg on `1000×1000`), with minor maximum spikes (`6.29 ms`).
 
-**Conclusion:** The x86-64 assembly implementation can easily process over 200 frames per second at 1000×1000 pixels...
+**Conclusion:** The performance evaluation confirms that the x86-64 assembly implementation efficiently performs grayscale image conversion from unsigned 8-bit integers to normalized floating-point values. Across both test systems, the implementation maintained relatively consistent execution times, processing up to one million pixels in approximately 4-5 ms. The observed scaling behavior indicates that the implementation handles increasing image dimensions efficiently, while the small differences between systems reflect variations in hardware performance. Overall, the results demonstrate the effectiveness of using x86-64 assembly for computationally efficient pixel-level operations.
 
 ## Program Output & Correctness Check
 
