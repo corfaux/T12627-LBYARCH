@@ -7,7 +7,7 @@ from pathlib import Path
 # and then check the output window for the path to the generated executable.
 # Once done, run test_runner.py in the root directory of the project to execute the tests.
 
-# EXE = Path("x64/Debug/lbyarchtest.exe")
+EXE = Path(r"C:\Users\your_name\source\repos\T12627-LBYARCH\x64\Debug\intTofloat.exe")
 
 TEST_DIR = Path("tests")
 EXPECTED_DIR = TEST_DIR / "expected"
