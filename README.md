@@ -154,4 +154,25 @@ The program was tested automatically using `test_runner.py` across 8 small image
 
 ![Python test](docs/python-test.png)
 
+## Contributors
 
+## Contributors
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/corfaux">
+        <img src="https://github.com/corfaux.png" width="100px;" alt="Ashley Paulianna S. Reyes"/>
+        <br />
+        <sub><b>Ashley Paulianna S. Reyes</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/angele34">
+        <img src="https://github.com/angele34.png" width="100px;" alt="Angel Arwen E. Reyes"/>
+        <br />
+        <sub><b>Angel Arwen E. Reyes</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
